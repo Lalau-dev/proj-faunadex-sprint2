@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Faunadex - Coleção Atualizada</title>
+    
+    <style>
+        body {
+            background-color: #1a1a2e;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 50px;
+        }
+
+        #modal-privacidade {
+            background-color: #16213e;
+            border: 2px solid #e94560;
+            padding: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 500px;
+        }
+
+        #tabuleiro {
+            display: grid;
+            grid-template-columns: repeat(3, 100px);
+            gap: 10px;
+            margin-bottom: 50px;
+        }
+        .slot {
+            width: 100px;
+            height: 100px;
+            border: 2px dashed #e94560;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #16213e;
+        }
+
+        .carta-container {
+            background-color: #16213e;
+            width: 300px;
+            border: 4px solid #e94560;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.8);
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .carta-container img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="modal-privacidade">
+        <h2>Aviso de Privacidade</h2>
+        <p>Aceite os termos para começar a jogar a Faunadex.</p>
+        <button>Eu Aceito</button>
+    </div>
+
+    <div id="tabuleiro">
+        <div class="slot" id="slot_1">1</div>
+        <div class="slot" id="slot_2">2</div>
+        <div class="slot" id="slot_3">3</div>
+        <div class="slot" id="slot_4">4</div>
+        <div class="slot" id="slot_5">5</div>
+        <div class="slot" id="slot_6">6</div>
+        <div class="slot" id="slot_7">7</div>
+        <div class="slot" id="slot_8">8</div>
+        <div class="slot" id="slot_9">9</div>
+    </div>
+
+    <div id="mao-jogador">
+        
+        <div class="carta-container">
+            <h2>Curupira Guardião</h2>
+            <p>Raridade: Épica</p>
+            <img src="curupira.jpg" alt="Curupira">
+            <ul>
+                <li>Força Cima: 8</li>
+                <li>Força Direita: 6</li>
+            </ul>
+        </div>
+
+        <div class="carta-container">
+            <h2>Onça Pintada</h2>
+            <p>Raridade: Rara</p>
+            <img src="onca.jpg" alt="Onça Pintada">
+            <ul>
+                <li>Força Cima: 9</li>
+                <li>Força Direita: 7</li>
+            </ul>
+        </div>
+
+        <div class="carta-container">
+            <h2>Mico-Leão-Dourado</h2>
+            <p>Raridade: Comum</p>
+            <img src="mico.jpg" alt="Mico">
+            <ul>
+                <li>Força Cima: 5</li>
+                <li>Força Direita: 4</li>
+            </ul>
+        </div>
+
+        <div class="carta-container">
+            <h2>Arara Azul</h2>
+            <p>Raridade: Rara</p>
+            <img src="arara.jpg" alt="Arara">
+            <ul>
+                <li>Força Cima: 6</li>
+                <li>Força Direita: 8</li>
+            </ul>
+        </div>
+
+        <div class="carta-container">
+            <h2>Boto Cor-de-Rosa</h2>
+            <p>Raridade: Épica</p>
+            <img src="boto.jpg" alt="Boto">
+            <ul>
+                <li>Força Cima: 7</li>
+                <li>Força Direita: 9</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
